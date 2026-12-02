@@ -33,4 +33,5 @@ Open index.html in your browser.
 
 # Possible improvements
 Make it fully responsive on mobile
+
 Add a working contact form
