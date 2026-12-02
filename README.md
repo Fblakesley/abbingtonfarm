@@ -15,7 +15,7 @@ Contact page with map
 
 
 # Built with
-HTML
+HTML,
 CSS 
 
 # Running it locally
