@@ -1,0 +1,308 @@
+*, *:before, *:after {
+margin: 0;
+padding: 0;
+border: 0;
+box-sizing: border-box;
+}
+
+/* text and body styles */
+
+body {
+    background-color: #CFD9CC;
+}
+
+
+a {
+text-decoration: none; 
+}
+
+h1, h2, h3, h4, h5, h6, .navbar a {
+    font-family: "Copse", serif;
+}
+
+p, a {
+      font-family: "Nunito", sans-serif;
+}
+
+/* header  */
+
+header {
+    display: flex;
+    background-color: #35642c;
+    padding: 20px 20px;
+    align-items: center;
+}
+
+header img {
+    width: 250px;
+    filter: drop-shadow(10px 5px 3px #1b32169d);
+}
+
+header img:hover{
+    width: 300px;
+}
+
+/* navbar styling */
+
+nav {
+    width: 100%;
+}
+
+.navbar ul {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    justify-content: flex-end;
+    padding-right: 100px;
+    color: #fff;
+}
+
+.navbar li {
+    list-style-type: none;
+}
+
+.navbar a {
+    color: #fff;
+    font-size: 25px;
+}
+
+.navbar a:hover{
+    font-size: 30px;
+}
+
+/* main section */
+
+.hero img {
+    height: 500px;
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+/* first section */
+
+.first-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+    border: 5px solid #fff;
+}
+
+.first-section-text {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.first-section a {
+    font-family: "Copse", serif;
+    display: flex;
+    justify-content: center;
+    background-color: #35642c;
+    color: white;
+    border-radius: 50px;
+}
+
+.first-section a:hover {
+    background-color: #519843;
+    font-size: 20px;
+}
+
+/* 2nd section */
+
+.second-section {
+    color: #fff;
+    background-color: #593F28;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+    border: 5px solid white;
+}
+
+.second-section a {
+    font-family: "Copse", serif;
+    display: flex;
+    justify-content: center;
+    background-color: #fff;
+    color: #593F28;
+    border-radius: 50px;
+}
+
+.second-section a:hover {
+    background-color: #519843;
+    font-size: 20px;
+}
+
+.second-section img, .first-section img  {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+
+.img-container2 {
+  width: 300px;
+  height: 300px;
+  border: 1px solid white;
+}
+
+.img-container2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* shop header */ 
+
+#shop-header {
+text-align: center;
+padding-top: 50px;
+}
+
+/* cards */
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 50px;
+    justify-content: space-evenly;
+}
+
+.cards-outline {
+    border: 5px solid white;
+}
+
+.card {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    padding: 20px;
+    color: #fff;
+    background-color: #593F28;
+    border-radius: 10%;
+}
+
+.card2 {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    padding: 20px;
+    color: #fff;
+    background-color: #35642c;
+    border-radius: 10%;
+}
+
+.card img, .card2 img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10%;
+    border: 2px solid white;;
+}
+
+.card p, .card2 p {
+    font-size: 18px;
+}
+
+/* cafe section */
+
+.cafe-text h2 {
+    padding-bottom: 10px;
+}
+
+
+.section-text {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* image containers */
+
+.img-container {
+  width: 300px;
+  height: 300px;
+  border: 1px solid black;
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* crops cow image */ 
+#cows {
+    object-position: right;
+}
+
+
+/* map */
+
+iframe {
+    width:600px;
+    height: 500px;
+    border: 1px solid black;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* footer section */
+
+
+footer {
+background-color:#35642c;
+padding: 50px;
+color: white;
+font-size: 20px;
+}
+
+.line {
+height: 200px;
+border: 0.1px solid white;
+margin: auto;
+margin-bottom: 4px;
+}
+
+.small-line {
+height: 25px;
+border: 0.1px solid white;
+margin: auto;
+margin-bottom: 4px;
+}
+
+
+.footer-container {
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+}
+
+.footer-sitemap {
+    display: flex;
+    flex-direction: column;
+    padding-right: 50px;
+}
+
+.footer-sitemap a:hover {
+    text-decoration: underline;
+}
+
+.footer-sitemap a {
+    color: white;
+}
+
